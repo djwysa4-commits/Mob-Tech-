@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wesley Tech — Melhores Antivírus 2025</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      line-height: 1.6;
+      background: #f9fafc;
+      color: #333;
+    }
+
+    header {
+      background: #0d1b2a;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+      max-width: 120px;
+      margin-bottom: 10px;
+    }
+    header h1 {
+      font-size: 2rem;
+    }
+    header p {
+      color: #bbb;
+    }
+
+    nav {
+      background: #1b263b;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { color: #00c6ff; }
+
+    main {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    h2.titulo {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      color: #0d1b2a;
+      border-left: 5px solid #00c6ff;
+      padding-left: 10px;
+    }
+
+    .intro {
+      margin-bottom: 20px;
+      font-size: 1rem;
+      color: #444;
+    }
+
+    .software {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 25px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 20px;
+    }
+    .software img {
+      max-width: 150px;
+      border-radius: 8px;
+    }
+    .software h3 {
+      margin-bottom: 10px;
+      color: #1b263b;
+    }
+    .software p {
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    .ad-space {
+      background: #ececec;
+      border: 2px dashed #ccc;
+      padding: 15px;
+      text-align: center;
+      margin: 20px 0;
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      background: #0d1b2a;
+      color: #bbb;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .software { flex-direction: column; text-align: center; }
+      .software img { margin: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Logo Wesley Tech">
+    <h1>Wesley Tech</h1>
+    <p>Tecnologia, inovação e segurança digital</p>
+  </header>
+
+  <nav>
+    <a href="#">Início</a>
+    <a href="#">Softwares</a>
+    <a href="#">Tutoriais</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <main>
+    <h2 class="titulo">🔒 Os 7 Melhores Softwares Antivírus em 2025</h2>
+    <p class="intro">Selecionamos os antivírus mais eficientes e confiáveis de 2025 para você proteger seus dispositivos contra vírus, malware e ataques virtuais.</p>
+
+    <div class="ad-space">[Anúncio Banner Principal]</div>
+
+    <div class="software">
+      <img src="antivirus1.jpg" alt="Kaspersky">
+      <div>
+        <h3>1. Kaspersky</h3>
+        <p>Reconhecido pela alta taxa de detecção e defesa em tempo real. Oferece ótima proteção contra phishing e ataques de ransomware.</p>
+      </div>
+    </div>
+
+    <div class="software">
+      <img src="antivirus2.jpg" alt="Bitdefender">
+      <div>
+        <h3>2. Bitdefender</h3>
+        <p>Equilíbrio entre performance e segurança. Interface simples e proteção multilayer contra ameaças modernas.</p>
+      </div>
+    </div>
+
+    <div class="software">
+      <img src="antivirus3.jpg" alt="Norton 360">
+      <div>
+        <h3>3. Norton 360</h3>
+        <p>Inclui VPN integrada e backup em nuvem. Ótimo para quem busca segurança completa em uma única solução.</p>
+      </div>
+    </div>
+
+    <div class="software">
+      <img src="antivirus4.jpg" alt="McAfee">
+      <div>
+        <h3>4. McAfee</h3>
+        <p>Proteção multiplataforma (Windows, Mac, Android, iOS). Tem foco em segurança familiar e navegação segura.</p>
+      </div>
+    </div>
+
+    <div class="software">
+      <img src="antivirus5.jpg" alt="Avast Premium">
+      <div>
+        <h3>5. Avast Premium</h3>
+        <p>Popular e confiável, com recursos como anti-ransomware e verificação de Wi-Fi para evitar invasões.</p>
+      </div>
+    </div>
+
+    <div class="software">
+      <img src="antivirus6.jpg" alt="ESET NOD32">
+      <div>
+        <h3>6. ESET NOD32</h3>
+        <p>Leve e eficiente, indicado para quem busca proteção sem pesar no desempenho do computador.</p>
+      </div>
+    </div>
+
+    <div class="software">
+      <img src="antivirus7.jpg" alt="Trend Micro">
+      <div>
+        <h3>7. Trend Micro</h3>
+        <p>Especialista em bloquear sites maliciosos e ataques de engenharia social. Boa escolha para segurança na web.</p>
+      </div>
+    </div>
+
+    <div class="ad-space">[Anúncio Rodapé]</div>
+  </main>
+
+  <footer>
+    <p>© 2025 Wesley Tech — Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
